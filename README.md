@@ -23,6 +23,9 @@ TOMD is a multimodal dataset specifically designed to capture complex, unstructu
 
 ## Data Access
 You can access the full dataset via the [Durham Collection](https://collections.durham.ac.uk/collections/r2dn39x159k).
+
+> **Note (2026-11-30):** this link currently returns `403 Forbidden` and the dataset cannot be downloaded. Please update it with a working download location.
+
 The dataset is provided in `.7z` compressed format. After downloading, please extract the archive using one of the following methods:
 
 #### How to Uncompress `.7z` Files
